@@ -1,0 +1,29 @@
+{
+  "entity": {
+    "sensor": {
+      "solar_power": { "default": "mdi:solar-power-variant" },
+      "battery_power": { "default": "mdi:home-battery" },
+      "load_power": { "default": "mdi:home-lightning-bolt" },
+      "grid_power": { "default": "mdi:transmission-tower" },
+      "generator_power": { "default": "mdi:generator-stationary" },
+      "grid_status": { "default": "mdi:transmission-tower" },
+      "island_status": { "default": "mdi:island" }
+    },
+    "binary_sensor": {
+      "storm_watch": {
+        "default": "mdi:weather-partly-cloudy",
+        "state": { "on": "mdi:weather-lightning-rainy" }
+      }
+    },
+    "number": {
+      "backup_reserve": { "default": "mdi:battery-lock" }
+    },
+    "select": {
+      "operational_mode": { "default": "mdi:cog-transfer" },
+      "energy_exports": { "default": "mdi:transmission-tower-export" }
+    },
+    "switch": {
+      "grid_charging": { "default": "mdi:battery-charging" }
+    }
+  }
+}

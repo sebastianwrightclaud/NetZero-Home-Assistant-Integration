@@ -1,0 +1,12 @@
+{
+  "domain": "netzero",
+  "name": "Netzero (Tesla Powerwall)",
+  "codeowners": ["@sebastianwrightclaud"],
+  "config_flow": true,
+  "documentation": "https://github.com/sebastianwrightclaud/NetZero-Home-Assistant-Integration",
+  "integration_type": "hub",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/sebastianwrightclaud/NetZero-Home-Assistant-Integration/issues",
+  "requirements": [],
+  "version": "1.0.0"
+}

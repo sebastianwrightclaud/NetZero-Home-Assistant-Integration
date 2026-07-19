@@ -1,0 +1,92 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Connect to Netzero",
+        "description": "Enter your Netzero energy site ID and API token. You can find both in the Netzero app under Account > Settings > Developer API.",
+        "data": {
+          "site_id": "Energy site ID",
+          "api_token": "API token"
+        }
+      },
+      "reauth_confirm": {
+        "title": "Re-authenticate Netzero",
+        "description": "The API token for site {site_id} is no longer valid. Enter a new token from the Netzero app (Account > Settings > Developer API).",
+        "data": {
+          "api_token": "API token"
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Failed to connect to the Netzero API",
+      "invalid_auth": "Invalid API token or site ID",
+      "unknown": "Unexpected error"
+    },
+    "abort": {
+      "already_configured": "This energy site is already configured",
+      "reauth_successful": "Re-authentication was successful"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Netzero options",
+        "data": {
+          "scan_interval": "Update interval (seconds)"
+        }
+      }
+    }
+  },
+  "entity": {
+    "sensor": {
+      "percentage_charged": { "name": "Battery" },
+      "solar_power": { "name": "Solar power" },
+      "battery_power": { "name": "Battery power" },
+      "load_power": { "name": "Home load" },
+      "grid_power": { "name": "Grid power" },
+      "generator_power": { "name": "Generator power" },
+      "grid_status": {
+        "name": "Grid status",
+        "state": {
+          "active": "Active",
+          "inactive": "Inactive"
+        }
+      },
+      "island_status": {
+        "name": "Island status",
+        "state": {
+          "on_grid": "On grid",
+          "off_grid": "Off grid"
+        }
+      },
+      "last_update": { "name": "Last update" }
+    },
+    "binary_sensor": {
+      "storm_watch": { "name": "Storm watch" }
+    },
+    "number": {
+      "backup_reserve": { "name": "Backup reserve" }
+    },
+    "select": {
+      "operational_mode": {
+        "name": "Operational mode",
+        "state": {
+          "autonomous": "Time-based control",
+          "self_consumption": "Self-powered",
+          "backup": "Backup only"
+        }
+      },
+      "energy_exports": {
+        "name": "Energy exports",
+        "state": {
+          "pv_only": "Solar only",
+          "battery_ok": "Everything",
+          "never": "Never"
+        }
+      }
+    },
+    "switch": {
+      "grid_charging": { "name": "Grid charging" }
+    }
+  }
+}
